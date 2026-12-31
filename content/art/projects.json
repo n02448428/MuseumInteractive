@@ -2,24 +2,22 @@
   "projects": [
     {
       "id": "art-1",
-      "title": "Abstract Patterns",
-      "description": "A series of abstract digital patterns",
-      "date": "2023-07-10",
-      "thumbnailUrl": "abstract.jpg"
+      "title": "Pixie Wall",
+      "description": "An infinite wall anyone can change",
+      "details": "Welcome to Pixie Wall \u2014 an infinite free-for-all where anyone can draw, claim territory, join forces, and make their mark. One cent per pixel, overwrite anyone.",
+      "projectUrl": "https://pixie-wall.dmitrymarkelov.workers.dev/"
     },
     {
       "id": "art-2",
-      "title": "Urban Landscapes",
-      "description": "Photographic series of urban environments",
-      "date": "2023-09-05",
-      "thumbnailUrl": "urban.jpg"
+      "title": "Faucets of Reality",
+      "description": "Podcast and writing",
+      "details": "Faucets of Reality \u2014 my podcast and writing on reality, consciousness, and creation."
     },
     {
       "id": "art-3",
-      "title": "Digital Portraits",
-      "description": "Digital art portraits exploring human emotion",
-      "date": "2023-11-18",
-      "thumbnailUrl": "portrait.jpg"
+      "title": "AIOSI",
+      "description": "My spirituality",
+      "details": "AIOSI is my spirituality: five principles of oneness. All Is One. Separation is Illusion."
     }
   ]
 }

@@ -3,22 +3,23 @@
     {
       "id": "social-1",
       "title": "GitHub",
-      "description": "Check out my coding projects and contributions",
-      "date": "2023-12-01",
+      "description": "My coding projects",
+      "details": "Check out my coding projects and contributions.",
       "projectUrl": "https://github.com/n02448428"
     },
     {
       "id": "social-2",
-      "title": "Twitter",
-      "description": "Follow me on X (formerly Twitter)",
-      "date": "2023-11-15",
-      "projectUrl": "https://x.com/0dotdmtr"
+      "title": "X",
+      "description": "Follow me on X",
+      "details": "Follow me on X: @dmitryamarkelov",
+      "projectUrl": "https://x.com/dmitryamarkelov"
     },
     {
       "id": "social-3",
-      "title": "Contact",
-      "description": "Always open to new project proposals, ideas, and conversations.",
-      "date": "2023-12-10"
+      "title": "Instagram",
+      "description": "@1.dmtr",
+      "details": "My main Instagram is @1.dmtr.",
+      "projectUrl": "https://instagram.com/1.dmtr"
     }
   ]
 }

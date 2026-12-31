@@ -2,24 +2,23 @@
   "projects": [
     {
       "id": "music-1",
-      "title": "Ambient Waves",
-      "description": "A calming ambient track with ocean sounds",
-      "date": "2023-06-15",
-      "audioFile": "ambient.mp3"
+      "title": "Dark Demeter",
+      "description": "A Moment's Reprise",
+      "details": "Dark Demeter is my album project from a few years ago. A Moment's Reprise is on YouTube."
     },
     {
       "id": "music-2",
-      "title": "Urban Beats",
-      "description": "Electronic beats with an urban vibe",
-      "date": "2023-08-22",
-      "audioFile": "urban.mp3"
+      "title": "Zero Dot Demeter",
+      "description": "EPs and singles",
+      "details": "Zero Dot Demeter \u2014 my music catalog of EPs and singles, listed on my website.",
+      "projectUrl": "https://dmitrymarkelov.com"
     },
     {
       "id": "music-3",
-      "title": "Piano Reflections",
-      "description": "Solo piano piece reflecting on life's journey",
-      "date": "2023-10-05",
-      "audioFile": "piano.mp3"
+      "title": "darkdmtr",
+      "description": "Music and more",
+      "details": "darkdmtr \u2014 another side of my music.",
+      "projectUrl": "https://darkdmtr.com/"
     }
   ]
 }

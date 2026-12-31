@@ -2,24 +2,23 @@
   "projects": [
     {
       "id": "tech-1",
-      "title": "Portfolio Gallery",
-      "description": "Interactive 3D portfolio built with Three.js and React",
-      "date": "2023-12-01",
-      "projectUrl": "https://github.com/n02448428/portfolio-gallery"
+      "title": "Neon Trailblazer",
+      "description": "A Tron-style 3D game in your browser",
+      "details": "Neon Trailblazer began as my 2025 hackathon game: ride, leave a trail, collect orbs, survive. Playable on phone or desktop.",
+      "projectUrl": "https://ntb-chi.vercel.app"
     },
     {
       "id": "tech-2",
-      "title": "Data Visualization Tools",
-      "description": "A collection of interactive data visualization components",
-      "date": "2023-10-15",
-      "projectUrl": "https://github.com/n02448428/data-viz"
+      "title": "Komorebi MindMate",
+      "description": "A calm AI companion in nature",
+      "details": "Komorebi MindMate \u2014 morning and evening intention sessions with a gentle AI companion, set in living nature scenes.",
+      "projectUrl": "https://komorebi-mindmate.netlify.app/"
     },
     {
       "id": "tech-3",
-      "title": "AI Text Generator",
-      "description": "Web app using machine learning for creative text generation",
-      "date": "2023-09-05",
-      "projectUrl": "https://github.com/n02448428/ai-text-gen"
+      "title": "SlimScreen",
+      "description": "Bookmarks, slimmed down",
+      "details": "SlimScreen \u2014 my bookmark tool, like a phone with a bookmark sticking out of the top."
     }
   ]
 }
